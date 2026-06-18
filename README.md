@@ -6,10 +6,7 @@ A desktop-based **Hospital Management System** built with **Java Swing** and **M
 
 ## Screenshots
 
-### Login Screen
-![Login Screen](login_screenshot.png)
 
-### Assignment Screenshots  
 *(Project requirements and documentation)*
 
 | | | |
