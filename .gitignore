@@ -1,0 +1,25 @@
+# Output directories
+out/
+out2/
+
+# IDE files
+*.class
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Build artifacts
+*.jar
+!lib/*.jar
+
+# Logs
+*.log
